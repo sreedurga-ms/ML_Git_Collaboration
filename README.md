@@ -36,3 +36,13 @@ for version control, branching, and team collaboration.
 
 4\. Merge stable code into main.
 
+\## Collaboration Workflow
+
+\- Developers work on separate feature branches.
+
+\- Changes are committed using Git.
+
+\- Pull requests are used for code review.
+
+\- Approved changes are merged into develop.
+
